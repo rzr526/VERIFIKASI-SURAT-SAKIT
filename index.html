@@ -1,0 +1,160 @@
+
+  <html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S4HV7VB9YX" type="992ef0b02daff3aee954d210-text/javascript"></script>
+      <script type="992ef0b02daff3aee954d210-text/javascript">
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-S4HV7VB9YX');
+    </script>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta charset="utf-8" />
+	<meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+
+	<meta name="description" content="login system">
+	<meta name="keyword" content="">
+	<meta name="author" content="sapeltu-core">
+	<title>Verifikasi | MyKlinik #Jadi Lebih Mudah</title>
+	<link rel="icon" type="image/ico" href=./uploaded/iconmyklinik.png>
+	<!-- <link rel="stylesheet" type="text/css" href="./sapeltucore/sc_credits/bootstrap/bootstrap.min.css">-->
+	<style type="text/css">
+	#login.panel .error{
+		border-left: .5em solid red;
+		border-right: .5em solid red;
+		font-size:12px;
+		text-align: center;
+		display: none ;
+	}
+
+    body{
+        font-size:15px !important;
+    }
+
+    .data-valid {
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        color: #fff;
+        width: 60px;
+        height: 60px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        display: -webkit-inline-box;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        justify-content: center;
+        -webkit-justify-content: center;
+        -ms-flex-pack: center;
+        padding-top: 12px;
+        font-size: 30px !important;
+        margin-bottom: 30px;
+        background-color: #428BCA;
+    }
+
+    .not-valid {
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        color: #fff;
+        width: 60px;
+        height: 60px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        display: -webkit-inline-box;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        justify-content: center;
+        -webkit-justify-content: center;
+        -ms-flex-pack: center;
+        padding-top: 12px;
+        font-size: 30px !important;
+        margin-bottom: 30px;
+        background-color: #e50952;
+    }
+
+    .left{
+        text-align:left !important;
+    }
+    .verifikasi-header {
+        padding: 15px;
+        background: #fff;
+    }
+    .verifikasi-box {
+        padding: 15px;
+        background: #fff;
+    }
+
+    table{
+        font-size:12px;
+    }
+    tr{
+        height: 25px;
+    }
+    .light-login1 {
+        background-color: 00a7fb !important;
+    }
+	</style>
+	<!-- bootstrap & fontawesome -->
+	<link rel="stylesheet" href="./sapeltucore/sc_credits/ace-master/assets/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="./sapeltucore/sc_credits/ace-master/assets/font-awesome/4.5.0/css/font-awesome.min.css" />
+
+
+	<link rel="stylesheet" href="./sapeltucore/sc_credits/ace-master/assets/css/fonts.googleapis.com.css" />
+
+	<!-- ace styles -->
+	<link rel="stylesheet" href="./sapeltucore/sc_credits/ace-master/assets/css/ace.min.css" />
+
+	<!--[if lte IE 9]>
+		<link rel="stylesheet" href="assets/css/ace-part2.min.css" />
+	<![endif]-->
+	<link rel="stylesheet" href="./sapeltucore/sc_credits/ace-master/assets/css/ace-rtl.min.css" />
+    <link rel="stylesheet" href="./sapeltucore/sc_credits/swal/sweetalert2.min.css">
+    <script src="./sapeltucore/sc_credits/swal/sweetalert2.min.js" type="992ef0b02daff3aee954d210-text/javascript"></script>
+</head>
+<body class="login-layout light-login1">
+	<div class="main-container">
+        <div class="main-content">
+			<div class="main-content-inner">
+                <div class="row"  style="margin-left: -15px !important;margin-right: -15px !important;">
+                    <div class="col-sm-12 verifikasi-header center">
+                        <img src=./uploaded/logomyklinik.png alt="" style="float:center" width="150px">
+                    </div>
+
+                </div>
+                <div class="space"></div>
+				<div class="row">
+					<div class="col-sm-3">
+					</div>
+					<div class="col-sm-6">
+						<!-- PAGE CONTENT BEGINS -->
+                        <div class="row">
+
+					        <div class="col-sm-12">
+                                <form class="form-horizontal" role="form" method="POST"  id="oForm" name="oForm">
+                                    <div id="DataVerifikasi" class="verifikasi-box" style="box-shadow:0 2px 2px 0 rgba(0,0,0,0.14), 0 3px 1px -2px rgba(0,0,0,0.12), 0 1px 5px 0 rgba(0,0,0,0.2);border:0;;border-radius:5px;"></div>
+                                </form>
+                            </div>
+                        </div>
+						<!-- PAGE CONTENT ENDS -->
+					</div><!-- /.col -->
+				</div><!-- /.row -->
+			</div>
+		</div>
+    </div><!-- /.main-container -->
+		<script type="992ef0b02daff3aee954d210-text/javascript" src="./sapeltucore/sc_credits/jquery/jquery.js"></script>
+		<script type="992ef0b02daff3aee954d210-text/javascript" src="./sapeltucore/sc_credits/bootstrap/bootstrap.min.js"></script>
+		<script type="992ef0b02daff3aee954d210-text/javascript" src="./sapeltucore/sc_include/sc.core.js"></script>
+        <script type="992ef0b02daff3aee954d210-text/javascript">
+            $('document').ready(function(){
+				cValue      = scGetDataForm(this) ;
+                                    scAjax('./login.ajax.php','VerifikasiSurat', 'idVerifikasiSurat=9e9e174b82f44ca7a56ccaf3c1725d67') ;
+                
+            });
+        </script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="992ef0b02daff3aee954d210-|49" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"78772c8e25524f9abc89a9d8168916d6","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
